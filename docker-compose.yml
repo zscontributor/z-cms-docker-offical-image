@@ -65,7 +65,7 @@ services:
   # uploads are proxied through cms-api (no browser-direct/presigned PUT).
   # --------------------------------------------------------------------------
   rustfs:
-    image: rustfs/rustfs:1.0.0-beta.8
+    image: rustfs/rustfs:1.0.3
     container_name: zcms-rustfs
     restart: unless-stopped
     environment:
