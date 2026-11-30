@@ -200,7 +200,7 @@ the environment variables to set and the one-time seed step.
 ## The images
 
 All images live under **`zcms`** on Docker Hub and are tagged by release version
-(`0.1.0`, `0.1`) plus `latest`. Pin an exact version in production (`ZCMS_VERSION`
+(`0.1.18`, `0.1`) plus `latest`. Pin an exact version in production (`ZCMS_VERSION`
 in `.env`); `latest` tracks the newest release.
 
 ```
@@ -296,7 +296,7 @@ maintainers and for anyone running a fork.
 - **CI:** [`.github/workflows/publish.yml`](.github/workflows/publish.yml) checks out
   the source repo at a chosen ref and pushes all six images multi-arch to
   `zcms/*`. It needs the `DOCKERHUB_USERNAME` / `DOCKERHUB_TOKEN` secrets.
-- **Local:** `NAMESPACE=zcms TAG=0.1.0 SRC=/path/to/z-cms
+- **Local:** `NAMESPACE=zcms TAG=0.1.18 SRC=/path/to/z-cms
   ./scripts/build-and-push.sh` (requires `docker login` and QEMU for the arm64 leg).
 
 A fork that changes built-in themes/plugins must sign them with its **own** key and
