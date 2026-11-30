@@ -21,7 +21,7 @@
 
 services:
   traefik:
-    image: traefik:v3.3
+    image: traefik:v3.8
     container_name: zcms-traefik
     restart: unless-stopped
     command:
