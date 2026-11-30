@@ -20,6 +20,8 @@ The NestJS core: authentication + 2FA, RBAC, content, media, menus, themes, the 
 
 ## Tags
 
+**Current release: [`0.1.18`](https://github.com/zscontributor/z-cms/releases/tag/v0.1.18)**. This is a security release, and upgrading is recommended: it includes Next.js 16.4.6, and the Compose stack now runs PostgreSQL 17.12, Traefik v3.8 and nginx 1.30. Pin it with `ZCMS_VERSION=0.1.18` in `.env`.
+
 - `X.Y.Z` — an exact, immutable release (pin this in production)
 - `X.Y` — the latest patch on that minor line
 - `latest` — the newest release
